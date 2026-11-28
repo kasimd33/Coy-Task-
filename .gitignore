@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# runtime database (auto-seeded on first run)
+data/db.json
+data/db.json.tmp
+
+# misc
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
+.env*
